@@ -1,5 +1,11 @@
 Welcome to the Unity-Playground wiki!
 
+Merge Rules:
+* Folder structure rules are adhered to
+* Develop **must** have been merged into the branch (fast-forward merge to develop is possible)
+* Has to work on all used VR hardware
+* Pull request description has to contain pull request goal (why do you want to merge this into develop?)
+
 Branching rules:
 \<Project Name\>/\<Branch name\>
 
